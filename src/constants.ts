@@ -22,7 +22,7 @@ export const TOOL_DATA: ToolShowcase[] = [
         solution: "Imported and merged two separate datasets (finance1 and finance2) into Power BI, created relationships between tables, and built an interactive dashboard with dynamic slicers allowing users to filter by year, loan grade, home ownership type, and month.",
         approach: "Data cleaning and transformation using Power Query. Created calculated measures using DAX formulas. Built interactive slicers for Year, Month, Grade, and Home Ownership filters. Designed multiple chart types: line charts, bar charts, pie charts, and stacked column charts.",
         outcome: "Discovered loan disbursements grew 118x from 2007 to 2012. Identified Grade A customers carry highest revolving balances. Found Source Verified customers made highest total payments (₹219.89M) vs Not Verified (₹109.27M).",
-        image: "/src/Power BI Dashboard.jpg"
+        image: "https://drive.google.com/file/d/1pidvnvqr4-hs_kq6WwUyaV_7nvwM10Bp/view?usp=drive_link"
       }
     ]
   },
